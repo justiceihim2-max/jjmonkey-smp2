@@ -1,0 +1,22 @@
+{
+  "name": "jjmonkey-smp2",
+  "main": "worker.js",
+  "compatibility_date": "2026-08-12",
+  "vars": {
+    "SERVER": "us.chi.1.sky.overnode.fr:25586"
+  },
+  "durable_objects": {
+    "bindings": [
+      { 
+        "name": "EAGLER_PROXY",
+        "class_name": "EaglerProxy"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["EaglerProxy"]
+    }
+  ]
+}
